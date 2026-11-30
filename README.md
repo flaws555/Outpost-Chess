@@ -23,10 +23,18 @@ thinks.
 **Opening book.** See book moves as you play through an opening, and switch between your own Polyglot
 (.bin) books.
 
-**Analyse any board on your screen.** Select a chess board in another window, such as a stream, a video
-or an analysis board on a website, and Outpost reads the position live and draws its arrows on top of it.
-It works out which side you're playing and whose move it is by itself. Calibrate once and it's
-remembered.
+**Screen overlay: analyse any board on your screen.** Select a chess board in another window and
+Outpost reads the position live and draws its arrows on top of it, in a transparent overlay that never
+gets in the way of your clicks. It works out which side is which and whose move it is by itself.
+Calibrate once and it's remembered.
+
+Where you can use it within chess.com and lichess rules:
+- analysis boards and game reviews on chess.com or lichess;
+- your own finished games, studies, and positions you set up yourself;
+- streams, videos and broadcasts you're watching.
+
+Not during your own live games, correspondence or daily games, or puzzles on those sites: both ban outside
+help there, and can close your account for it.
 
 **Game review.** Load or paste a PGN and every move gets a label from Best to Blunder, with an accuracy
 score for each player, an eval graph, the better move shown as an arrow, and how likely each rating
@@ -46,8 +54,8 @@ level was to play each move. Export it as an annotated PGN.
 **Requirements:** Windows 10 or 11 (64-bit). You need the internet to activate, and the app checks your
 license when it starts; it keeps working offline for up to 3 days. Each key works on one PC.
 
-**Fair play:** Outpost is built for study, review and practice. Using analysis help during rated games
-against other people breaks the rules of chess sites.
+**Fair play:** Outpost is built for study, review and practice. Using any analysis help, including the
+screen overlay, during your own games on chess.com, lichess or other sites breaks their rules.
 
 ---
 
