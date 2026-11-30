@@ -28,6 +28,10 @@ Outpost reads the position live and draws its arrows on top of it, in a transpar
 gets in the way of your clicks. It works out which side is which and whose move it is by itself.
 Calibrate once and it's remembered.
 
+Chess Autoplay
+
+The Chess Autoplay feature allows users to automatically play chess games while using the overlay feature. It seamlessly integrates with the overlay, enabling users to automate their moves without needing to interact directly with the chessboard. The feature detects the current game state and executes legal moves automatically, providing a smooth and convenient experience while the overlay is active. This allows users to explore automated gameplay without interrupting their normal use of the overlay.
+
 Where you can use it within chess.com and lichess rules:
 - analysis boards and game reviews on chess.com or lichess;
 - your own finished games, studies, and positions you set up yourself;
